@@ -18,6 +18,24 @@ A woman asks the lights of dawn and dusk to fetch her sweetheart. By the time sh
 
 [Read the five moments, from morning to the crossroads](readings/001-modlitwa-o-meza/) · [See the original page in *Wisła*](https://bc.umcs.pl/Content/33276/PDF/czas18_17_1903_3.pdf#page=133)
 
+## [02 · Wulf and Eadwacer — Our song, yours and mine](readings/002-wulf-and-eadwacer/)
+
+*The Exeter Book, c. 970 · Old English, English and Polish*
+
+> Þæt mon eaþe tosliteð<br>
+> þætte næfre gesomnad wæs,<br>
+> uncer giedd geador.
+
+> How easily we tear apart<br>
+> what was never joined —<br>
+> our song, yours and mine.
+
+> Jak łatwo rozerwać to,<br>
+> czego nigdy nie złączono —<br>
+> pieśń nas dwojga.
+
+[Read the original and the translation](readings/002-wulf-and-eadwacer/) · [See the manuscript, folio 101r](https://theexeterbook.exeter.ac.uk/viewer.html?imageset=single&image=101r)
+
 ---
 
 *Lost poems* collects words worth reading aloud that survive in unexpected places. Each reading pairs a historical source with a new translation and shows where interpretation begins. Some of these texts have been in print for centuries.
