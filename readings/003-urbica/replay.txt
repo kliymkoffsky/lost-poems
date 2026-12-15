@@ -1,0 +1,3 @@
+EDB/EDB18356.xml Urbica on line 8 matches initials 2 to 7 | preceding initials OURBICA
+EDB/EDB41410.xml Bassae on line 23 matches initials 3 to 8 | preceding initials ??BASSAESUAE?GAUDENTIU
+{'XML records': 40760, 'Latin metrical blocks': 500, 'matches': 2}

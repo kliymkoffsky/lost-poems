@@ -1,0 +1,11 @@
+13026 records | 246 tokens of 60310 across 87 records | 10 exact encodings
+oraec135-43-8	[47,18]	pr,t	𓉐𓂋𓏏𓍁𓈒𓏥	https://oraec.github.io/corpus/oraec135-43.html
+oraec135-50-9	[47,21]	pr,t	𓉐𓂋𓏏𓍁𓈒𓏥	https://oraec.github.io/corpus/oraec135-50.html
+oraec229-6-6	[21.12 = Vso 4.12]	pr,t	𓉐𓂋𓏏𓍁𓈒𓏥	https://oraec.github.io/corpus/oraec229-6.html
+oraec229-8-7	[21.14 = Vso 4.14]	pr,t	𓉐𓂋𓏏𓍁𓈒𓏥	https://oraec.github.io/corpus/oraec229-8.html
+oraec229-9-8	[21.14 = Vso 4.14]	pr,t	𓉐𓂋𓏏𓍁𓈒𓏥	https://oraec.github.io/corpus/oraec229-9.html
+oraec233-33-1	[B10]	pr,t	𓉐𓂋𓏏𓍁𓈒𓏥	https://oraec.github.io/corpus/oraec233-33.html
+oraec54-72-4	[27,11]	pr,t	𓉐𓂋𓏏𓍁𓈒𓏥	https://oraec.github.io/corpus/oraec54-72.html
+oraec595-1-20	[1]	⸢pr,t⸣	𓉐𓂋𓏏𓍁𓈒𓏥	https://oraec.github.io/corpus/oraec595-1.html
+oraec70-4-4	[3]	pr,t	𓉐𓂋𓏏𓍁𓈒𓏥	https://oraec.github.io/corpus/oraec70-4.html
+oraec842-24-3	[C8]	pr,t	𓉐𓂋𓏏𓍁𓈒𓏥	https://oraec.github.io/corpus/oraec842-24.html
