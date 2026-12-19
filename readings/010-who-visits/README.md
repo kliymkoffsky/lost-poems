@@ -35,6 +35,76 @@ She gives him two exclamation marks to worry about. Then, without even finishing
 
 Dwa wykrzykniki po słowie „Nikt”. Syn zdąży się zmartwić, a tu jeszcze w tym samym zdaniu zjawia się dwoje gości. Lis wpada często. Sowa nie opuściła ani jednej nocy.
 
+## Five crossed-out lines · Pięć skreślonych linijek
+
+Go back to the fox. **The word immediately before “Pytasz” is crossed out. It appears to be *lepszy* — “better.”** Follow the strokes up the page and a second version of her social life comes into view.
+
+Wróćmy do lisa. **Tuż przed „Pytasz” widać skreślone słowo. Czytamy je jako „lepszy”.** W tych pięciu linijkach kryje się opowieść o tym, czego Katarzyna spodziewała się po karnawale.
+
+[![Five lines are crossed out after the break for dinner. The last of them ends on the same line as the question about visitors.](through.jpg)](folio-11v.jpg)
+
+*Biblioteka Jagiellońska, [BJ Rkp. 8656 III, f. 11v](https://jbc.bj.uj.edu.pl/Content/766405/NDIGORP033493.pdf#page=26). [Whole leaf, original colour](folio-11v.jpg). The cancellation and the text beneath it are visible together.*
+
+**Our tentative reading · Proponowany odczyt skreślenia**
+
+> przez karnawał chodziłam jeszcze częściej,<br>
+> bo przecież jestem wdową, więc sobie różnie<br>
+> myślałam, ale widocznie nie miałam [szczęścia?]<br>
+> tego roku — może przyszły karnawał będzie<br>
+> lepszy.
+
+**In English**
+
+> During Carnival I went even more often.<br>
+> I’m a widow, after all, and all sorts of thoughts<br>
+> went through my head. But it seems I had no [luck?]<br>
+> this year. Perhaps next Carnival will be<br>
+> better.
+
+**Po dzisiejszemu**
+
+> W karnawale chodziłam tam jeszcze częściej.<br>
+> Przecież jestem wdową, więc różne rzeczy chodziły mi po głowie.<br>
+> Widocznie w tym roku nie miałam szczęścia.<br>
+> Może za rok będzie lepiej.
+
+Where did she go? Immediately above the dinner interruption we read *ku kościołowi czasem zachodzę*. She sometimes goes over to the church. Read past the aside about potatoes and cabbage, and *jeszcze częściej* picks up that thought. [Ash Wednesday fell on 15 February in 1899](https://www.dlibra.umcs.lublin.pl/Content/48515/Kalendarz%20Przewodnika%20Katolickiego%20czas4903_1899.pdf#page=13). She was looking back on a Carnival that had ended less than two weeks earlier.
+
+Dokąd chodziła? Przed przerwą na obiad odczytujemy „ku kościołowi czasem zachodzę”. Po uwadze o ziemniakach z kapustą skreślone „jeszcze częściej” podejmuje ten sam wątek. Popielec wypadł wówczas 15 lutego. Od końca karnawału minęły niecałe dwa tygodnie.
+
+Read straight across the deletion into her answer. Perhaps next Carnival will be better. You ask who comes to see me? Nobody!! Suddenly the fox has competition for the part of a caller. The thought that she might have liked a suitor is our reading of the joke. The page names none.
+
+Przeczytajmy koniec skreślenia razem z odpowiedzią. Może przyszły karnawał będzie lepszy. Pytasz, czy kto u mnie bywa? Nikt!! Teraz „wizyty” lisa brzmią trochę jak zaloty. Tak rozumiemy ten żart. W liście nie pada imię żadnego konkurenta do ręki Katarzyny.
+
+### One uncertain word · Jedno niepewne słowo
+
+![Top, the cancelled noun. Middle, the same word at a fixed brightness threshold. Bottom, the clear word szczęście higher on the same page.](comparison.jpg)
+
+The first two strips show the end of the third crossed-out line. The bottom one shows *szczęście* higher up, where Katarzyna says her son’s happiness helps her health. Compare the strokes immediately before the tail of *ę*. We see what looks like *z–c–z* in both places. That favours *szczęścia* (“luck”) over our other candidate, [*wzięcia*](https://wsjp.pl/haslo/podglad/46516/wziecie) (“popularity” or “appeal”). The end of the word is crowded against the edge. We keep the question mark.
+
+Na górze widać koniec trzeciej skreślonej linijki. Pośrodku jest ten sam wyraz w czerni i bieli. U dołu widać „szczęście” z wcześniejszego zdania na tej samej stronie. Przed ogonkiem „ę” w obu miejscach dopatrujemy się liter „zcz”. Dlatego skłaniamy się ku „szczęścia”. Rozważaliśmy też „wzięcia”. Przy prawym brzegu kartki litery są stłoczone, więc zostawiamy znak zapytania.
+
+We cannot tell who crossed out these words, when, or why. Dictation leaves open whose joke it was. We have not checked how the 1988 edition handles the deletion. This is a proposed reading of the manuscript.
+
+Nie wiemy, kto, kiedy ani dlaczego skreślił te słowa. Przy dyktowaniu trudno nawet rozstrzygnąć, kto żartował. Nie udało nam się sprawdzić, jak potraktowano skreślenie w wydaniu z 1988 roku. Proponujemy własny odczyt rękopisu.
+
+<details>
+<summary>Check the image comparison · Jak sprawdzić porównanie</summary>
+
+The [full leaf](folio-11v.jpg) is the embedded JPEG from page 26 of the library PDF. Both crops are the same size and enlarged threefold. Only the middle strip uses a 24% grayscale threshold. The threshold shows dark strokes from both the writing and the crossing out. It cannot tell us whether the same hand made both.
+
+Plik zawiera skan z 26. strony bibliotecznego PDF-u. Porównujemy wycinki tej samej wielkości w trzykrotnym powiększeniu. Tylko na środkowym pasku zastosowano próg jasności 24%. Pozostają na nim ciemne fragmenty zarówno liter, jak i skreślenia.
+
+```sh
+magick \
+  \( folio-11v.jpg -crop 196x72+1048+1239 +repage \) \
+  \( folio-11v.jpg -crop 196x72+1048+1239 +repage -colorspace Gray -threshold 24% \) \
+  \( folio-11v.jpg -crop 196x72+1001+489 +repage \) \
+  -append -resize 300% -quality 94 comparison.jpg
+```
+
+</details>
+
 ## The man holding the pen · Kto trzymał pióro
 
 Katarzyna Smreczyńska could read. To write back to her son Franciszek, the writer known as Władysław Orkan, she needed somebody to take dictation. He had been waiting a week and was getting anxious. It hurt a little, she told him, to be reproached for her silence.
