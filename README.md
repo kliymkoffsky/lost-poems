@@ -16,6 +16,7 @@ A poem can survive inside a book cover, along the tail of a snake or in a king鈥
 | [06 路 The snake鈥檚 last wish](readings/006-pompeii/) | A line scratched into Pompeian plaster promises a blessing. Which one? |
 | [07 路 Give up your staying away](readings/007-birch-bark/) | A widow pleads for a visit on birch bark. Did he write back? |
 | [08 路 The borrowed line](readings/008-borrowed-line/) | One final letter changes who lends and who borrows. |
+| [09 路 The letter that went home](readings/009-little-letter/) | Why did a corporal at the front want people to leave this rhyme out? |
 
 ## A taste of the collection
 
