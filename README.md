@@ -18,6 +18,7 @@ A poem can survive inside a book cover, along the tail of a snake or in a king鈥
 | [08 路 The borrowed line](readings/008-borrowed-line/) | One final letter changes who lends and who borrows. |
 | [09 路 The letter that went home](readings/009-little-letter/) | Why did a corporal at the front want people to leave this rhyme out? |
 | [10 路 Who comes to see you?](readings/010-who-visits/) | What did someone cross out just before a widow told her son that nobody visits? |
+| [11 路 The second beer](readings/011-wulfstan/) | At a Baltic wake, two vessels stand full of beer. Why do both freeze in Polish and one in English? |
 
 ## A taste of the collection
 
