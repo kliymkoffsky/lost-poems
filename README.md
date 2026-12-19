@@ -19,6 +19,7 @@ A poem can survive inside a book cover, along the tail of a snake or in a king鈥
 | [09 路 The letter that went home](readings/009-little-letter/) | Why did a corporal at the front want people to leave this rhyme out? |
 | [10 路 Who comes to see you?](readings/010-who-visits/) | What did someone cross out just before a widow told her son that nobody visits? |
 | [11 路 The second beer](readings/011-wulfstan/) | At a Baltic wake, two vessels stand full of beer. Why do both freeze in Polish and one in English? |
+| [12 路 Miss Ludwika鈥檚 half-z艂oty](readings/012-miss-ludwika/) | Did Chopin invent a rhyme that also turns up in a cavalry story and a tale by Konopnicka? |
 
 ## A taste of the collection
 
