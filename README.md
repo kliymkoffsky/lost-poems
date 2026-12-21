@@ -21,6 +21,7 @@ A poem can survive inside a book cover, along the tail of a snake or in a king鈥
 | [11 路 The second beer](readings/011-wulfstan/) | At a Baltic wake, two vessels stand full of beer. Why do both freeze in Polish and one in English? |
 | [12 路 Miss Ludwika鈥檚 half-z艂oty](readings/012-miss-ludwika/) | Did Chopin invent a rhyme that also turns up in a cavalry story and a tale by Konopnicka? |
 | [13 路 The barber keeps time](readings/013-the-barber/) | Chopin falls, the mazurka stops, and the printer switches to prose. Can you still hear the rhyme? |
+| [14 路 The poem that fell from the ceiling](readings/014-otto/) | How did a dead man鈥檚 New Year鈥檚 greeting get an actor barred from the stage and end up in a Warsaw classroom? |
 
 ## A taste of the collection
 
